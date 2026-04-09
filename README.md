@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Candy Match
 
-# Run and deploy your AI Studio app
+A scalable Match-3 game built with React, Express, and MongoDB.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/d2d3ec10-ddfc-431d-a268-dd1d4f194c32
+- **Guest-based Progression**: No account needed, progress is saved to local storage and synced with the backend.
+- **Level System**: Multiple levels with increasing difficulty and target scores.
+- **Session Tracking**: Backend tracking of game sessions for anti-cheat and analytics.
+- **Global Leaderboards**: Compete with other players globally.
+- **Special Tiles**: Striped, Wrapped, and Color Bomb tiles for explosive gameplay.
+- **Responsive Design**: Fully playable on mobile and desktop.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend**: React 19, Tailwind CSS 4, Motion, Lucide React.
+- **Backend**: Node.js, Express, Mongoose (MongoDB), Zod (Validation).
+- **Development**: Vite, tsx, MongoDB Memory Server (for local development without a real DB).
 
+## Getting Started
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Project Structure
+
+- `server/`: Backend controllers, middleware, models, and routes.
+- `src/`: Frontend React application.
+- `server.ts`: Main entry point for the Express server.
+- `seed.ts`: Script to seed initial level data.
