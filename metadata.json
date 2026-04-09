@@ -1,0 +1,5 @@
+{
+  "name": "Candy Match: Premium Backend Edition",
+  "description": "A scalable Match-3 game with a Node.js/Express/MongoDB backend, featuring guest-based progression, session tracking, and global leaderboards.",
+  "requestFramePermissions": []
+}
